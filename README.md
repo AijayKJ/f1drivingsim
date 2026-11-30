@@ -33,9 +33,16 @@ Spēlēšanas cikls sastāv no šādiem soļiem:
 
 Galvenās spēles mehānikas:
 * Paātrinājuma un inerces kontrole.
-* Joslu maiņas un kustību sistēma.
-* 
-<img width="709" height="496" alt="image" src="https://github.com/user-attachments/assets/06f2bad2-7e05-4c30-8016-98a1054f1b34" />
+* Joslu maiņas un stūrēšanas sistēma.
+* Punktu uzskaites sistēma atkarībā no laika un distances.
+* Sadursmju reģistrācija un spēles beigu nosacījums.
+
+*Ja spēlētāja mašīnas koordinātas sakrīt ar šķēršļa robežām, iestājas sadursmes situācija, kuras sekas ir spēles apturēšana un punktu skaitīšanas pārtraukšana.*
+
+## Spēles ekrāna makets
+Zemāk ir redzams plānotais spēles izskats.
+![image](f1sim.png)
+
 
 
 
