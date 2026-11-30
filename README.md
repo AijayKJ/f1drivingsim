@@ -44,7 +44,22 @@ Zemāk ir redzams plānotais spēles izskats.
 
 ![image](f1sim.png)
 
+## Īss tehniskais plāns C++
+Spēli ir paredzēts izstrādāt, izmantojot **C++** programmu valodu.
 
+Nepieciešamie mainīgie:
+* `int playerSpeed` – glabā pašreizējo mašīnas ātrumu.
+* `int score` – uzkrāj spēlētāja iegūtos punktus.
+* `bool isGameOver` – nosaka, vai spēle ir beigusies.
+
+Pseidokods spēles ciklam:
+```text
+WHILE spēles_statuss == ACTIVE:
+    JA nospiests('W') tad playerSpeed = playerSpeed + 1
+    JA nospiests('A') tad pozīcijaX = pozīcijaX - 5
+    JA nospiests('D') tad pozīcijaX = pozīcijaX + 5
+    score = score + 1
+    ATJAUNINĀT ekrānu()
 
 
 
