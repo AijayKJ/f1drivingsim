@@ -1,4 +1,4 @@
-<img width="709" height="496" alt="image" src="https://github.com/user-attachments/assets/d6c8d93b-7236-4be5-a5f3-f7b317ee0cc8" /># 2D Sacīkšu Spēle
+# 2D Sacīkšu Spēle
 Autors: Alekss Artis Kopeika
 Vienkārša 2D stila autosacīkšu spēle, kurā spēlētājam ir jābrauc ar automašīnu, izmantojot tastatūras taustiņus un iegūt punktiem.
 
@@ -34,6 +34,7 @@ Spēlēšanas cikls sastāv no šādiem soļiem:
 Galvenās spēles mehānikas:
 * Paātrinājuma un inerces kontrole.
 * Joslu maiņas un kustību sistēma.
+* 
 <img width="709" height="496" alt="image" src="https://github.com/user-attachments/assets/06f2bad2-7e05-4c30-8016-98a1054f1b34" />
 
 
