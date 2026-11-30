@@ -67,15 +67,15 @@ Minimālajai spēlamajai versijai (MVP) jānodrošina viena pilna cikla izspēle
 
 MVP funkcijas:
 
-*Loga atvēršana un pamata grafikas attēlošana.
+* Loga atvēršana un pamata grafikas attēlošana.
 
-*Mašīnas kustība uz priekšu un kontrole ar taustiņiem.
+* Mašīnas kustība uz priekšu un kontrole ar taustiņiem.
 
-*Punktu skaitīšana laika gaitā.
+* Punktu skaitīšana laika gaitā.
 
-*Pamata sadursmes detektēšana ar malu.
+* Pamata sadursmes detektēšana ar malu.
 
-*Spēles beigu ekrāna parādīšana un restartēšana.
+* Spēles beigu ekrāna parādīšana un restartēšana.
 
 Izstrādes posmi:
 
@@ -87,9 +87,9 @@ Izstrādes posmi:
 
 Papildu idejas vēlākam laikam:
 
-*Dažādu pretinieku automašīnu pievienošana uz ceļa.
+* Dažādu pretinieku automašīnu pievienošana uz ceļa.
 
-*Jaudas uzlabojumu (power-ups) vākšana.
+* Jaudas uzlabojumu (power-ups) vākšana.
 
 ## Pārbaudes plāns
 |Situācija vai sākuma stāvoklis | Spēlētāja darbība| Sagaidāmais rezultāts|
@@ -100,7 +100,7 @@ Papildu idejas vēlākam laikam:
 
 ## Avoti
 * [Road Fighter(1984) Wikipedia](https://en.wikipedia.org/wiki/Road_Fighter)
-* Makets: [bilde](f1sim.png)
+* [Makets](f1sim.png)
 * [GeeksForGeeks README.md File](https://www.geeksforgeeks.org/git/what-is-readme-md-file/)
 
 
