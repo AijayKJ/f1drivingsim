@@ -93,6 +93,7 @@ Papildu idejas vēlākam laikam:
 
 ## Pārbaudes plāns
 |Situācija vai sākuma stāvoklis | Spēlētāja darbība| Sagaidāmais rezultāts|
+| :--- | :---: | :--- |
 |Spēle ir sākusies |Nospiež taustiņu W	| Automašīna sāk palielināt ātrumu|
 |Mašīna atrodas centrā |Nospiež taustiņu A	| Automašīna pārvietojas pa kreisi|
 |Mašīna iebrauc malā | Turpina kustību bez stūrēšanas| Iestājas sadursme, spēle apstājas|
