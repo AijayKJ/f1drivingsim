@@ -60,11 +60,42 @@ WHILE spēles_statuss == ACTIVE:
     JA nospiests('D') tad pozīcijaX = pozīcijaX + 5
     score = score + 1
     ATJAUNINĀT ekrānu()
+```
 
+## Minimālā spēlējamā versija un darba plāns
+Minimālajai spēlamajai versijai (MVP) jānodrošina viena pilna cikla izspēle no sākuma līdz beigām un atsākšana.
 
+MVP funkcijas:
 
+    Loga atvēršana un pamata grafikas attēlošana.
 
+    Mašīnas kustība uz priekšu un kontrole ar taustiņiem.
 
+    Punktu skaitīšana laika gaitā.
+
+    Pamata sadursmes detektēšana ar malu.
+
+    Spēles beigu ekrāna parādīšana un restartēšana.
+
+Izstrādes posmi:
+
+1. posms: Projekta struktūras izveide, loga un vadības taustiņu piesaiste C++.
+
+2. posms: Spēles objektu (mašīnas un ceļa) renderēšana un kustības loģikas ieviešana.
+
+3. posms: Punktu skaitītāja, sadursmju kontroles un MVP testa versijas pabeigšana.
+
+Papildu idejas vēlākam laikam:
+
+    Dažādu pretinieku automašīnu pievienošana uz ceļa.
+
+    Jaudas uzlabojumu (power-ups) vākšana.
+
+## Pārbaudes plāns
+|Situācija vai sākuma stāvoklis | Spēlētāja darbība| Sagaidāmais rezultāts|
+|Spēle ir sākusies |Nospiež taustiņu W	| Automašīna sāk palielināt ātrumu|
+|Mašīna atrodas centrā |Nospiež taustiņu A	| Automašīna pārvietojas pa kreisi|
+|Mašīna iebrauc malā | Turpina kustību bez stūrēšanas| Iestājas sadursme, spēle apstājas|
 
 
 
