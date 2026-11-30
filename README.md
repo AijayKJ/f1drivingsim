@@ -41,6 +41,7 @@ Galvenās spēles mehānikas:
 
 ## Spēles ekrāna makets
 Zemāk ir redzams plānotais spēles izskats.
+
 ![image](f1sim.png)
 
 
